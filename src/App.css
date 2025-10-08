@@ -1,0 +1,140 @@
+.app-container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 15px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.title {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  color: #444;
+}
+
+/* Input Section */
+.input-section {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-section input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.input-section button {
+  padding: 10px 15px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.input-section button:hover {
+  background: #0056b3;
+}
+
+/* Sticky Notes Grid */
+.notes-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 15px;
+  padding: 0;
+  margin: 0;
+}
+
+/* Individual Sticky Note */
+.note-item {
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.2);
+  position: relative;
+  min-height: 120px;
+  word-wrap: break-word;
+  background: #fff9c4; /* default yellow */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* pushes actions to bottom */
+}
+
+/* Alternate colors */
+.note-item:nth-child(3n + 1) {
+  background: #fff9c4; /* yellow */
+}
+
+.note-item:nth-child(3n + 2) {
+  background: #ffe0b2; /* orange */
+}
+
+.note-item:nth-child(3n + 3) {
+  background: #c8e6c9; /* green */
+}
+
+/* Note Content */
+.note-content {
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.note-date {
+  display: block;
+  font-size: 0.7rem;
+  color: #555;
+  margin-top: 5px;
+}
+
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* Action Buttons positioned at bottom-right */
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.actions button {
+  padding: 6px;
+  border: none;
+  border-radius: 50%; /* fully round */
+  cursor: pointer;
+  font-size: 1.1rem; /* icon size */
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* slight shadow */
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.actions button:nth-child(1) {
+  background: #28a745; /* Done / Undo */
+  color: white;
+}
+
+.actions button:nth-child(2) {
+  background: #ffc107; /* Edit */
+  color: black;
+}
+
+.actions button:nth-child(3) {
+  background: #dc3545; /* Delete */
+  color: white;
+}
+
+/* Hover effect: pop up slightly */
+.actions button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
